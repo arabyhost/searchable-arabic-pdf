@@ -13,7 +13,7 @@ Try it on your own file: **[Searchable Arabic PDF](https://arabyhost.com/en/tool
 - Tells for every page how sure the reading is. A person can then see which pages need a look.
 - Can be stopped at any time; the pages that are finished are kept.
 
-The letters are read by [arabic-ocr](https://www.npmjs.com/package/arabic-ocr), which adds to Tesseract what Arabic needs, the digits ٠-٩ above all.
+The letters are read by [arabic-ocr](https://github.com/arabybot/arabic-ocr), which adds to Tesseract what Arabic needs, the digits ٠-٩ above all.
 
 ## How well it works
 
@@ -33,7 +33,7 @@ Finding and copying were checked with the engine of Chrome and Edge (pdfium) and
 ## Install
 
 ```sh
-npm install searchable-arabic-pdf
+npm install github:arabyhost/searchable-arabic-pdf
 npx searchable-arabic-pdf-files public/pdf
 ```
 
